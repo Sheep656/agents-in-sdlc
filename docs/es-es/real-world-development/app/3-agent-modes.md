@@ -111,6 +111,10 @@ El código parece correcto, pero ¿se ejecuta? Iniciemos la aplicación como ant
     Stop the dev server and close the browser canvas.
     ```
 
+## Mantén esta sesión para las siguientes lecciones
+
+Todavía no crees ni combines la PR de filtrado. Conserva esta sesión, este worktree y esta rama para las lecciones 4 a 8. A continuación, aplicarás instrucciones personalizadas al código del filtrado y después añadirás mejoras de habilidad y QA antes de crear y combinar la PR conjunta en la lección 8. Puedes dejar la sesión inactiva después de detener el servidor de desarrollo; vuelve a la misma sesión en la siguiente lección.
+
 ## Resumen y pasos siguientes
 
 Has utilizado distintos modos de agente para desarrollar y revisar una funcionalidad. En esta lección:
@@ -128,4 +132,5 @@ A continuación, profundizarás en cómo se genera el código y te asegurarás d
 - [Trabajar con sesiones de agente en la aplicación GitHub Copilot][agent-sessions]
 
 [next-lesson]: ../4-custom-instructions/
+[agent-sessions]: https://docs.github.com/copilot/how-tos/github-copilot-app/agent-sessions
 [agent-sessions]: https://docs.github.com/copilot/how-tos/github-copilot-app/agent-sessions
